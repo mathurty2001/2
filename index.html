@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>同济大学 · 三角洲大战场</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div id="bg" aria-hidden="true">
+      <div class="grain"></div>
+      <div class="scanlines"></div>
+      <div class="glow"></div>
+    </div>
+
+    <main id="app">
+      <canvas id="stage" role="img" aria-label="动态纸张物理效果海报"></canvas>
+
+      <section class="hud" aria-label="页面信息">
+        <div class="title">
+          <div class="kicker">TONGJI × DELTA</div>
+          <h1>同济大学 · 三角洲大战场</h1>
+          <p class="sub">拖拽纸张让“战场海报”起伏；移动鼠标制造风；双击切换战斗特效。</p>
+        </div>
+
+        <div class="controls">
+          <button id="btnReset" type="button" class="btn">复位</button>
+          <button id="btnMode" type="button" class="btn">战斗模式：关</button>
+        </div>
+
+        <div class="badge">
+          <div class="dot"></div>
+          <div class="txt">纸张物理模拟 / 鼠标交互 / 三角洲元素占比更高</div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
